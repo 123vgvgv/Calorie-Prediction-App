@@ -2,8 +2,6 @@
 
 A **machine learning-powered Streamlit web app** that predicts the number of calories burned based on user inputs like age, gender, height, weight, duration of exercise, heart rate, and body temperature.
 
-🚀 **Live Demo**: [Calorie Prediction App](https://calorie-prediction-app-9hjuwz7kxah2pltik8qz8b.streamlit.app/)
-
 ---
 
 ## 📊 Features
